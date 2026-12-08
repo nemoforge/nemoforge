@@ -42,8 +42,6 @@ Hi, I'm **DINH DUC LOC | 丁德祿**, based in **Ho Chi Minh City, Vietnam**, wo
 
 ## Tech Stack
 
-### Web Development
-
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&amp;logo=html5&amp;logoColor=58A6FF" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&amp;logo=css3&amp;logoColor=58A6FF" alt="CSS3" />
@@ -56,22 +54,16 @@ Hi, I'm **DINH DUC LOC | 丁德祿**, based in **Ho Chi Minh City, Vietnam**, wo
   <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&amp;logo=tailwindcss&amp;logoColor=58A6FF" alt="Tailwind CSS" />
 </p>
 
-### Applications
-
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&amp;logo=flutter&amp;logoColor=58A6FF" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&amp;logo=dart&amp;logoColor=58A6FF" alt="Dart" />
 </p>
-
-### Backend & Databases
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=58A6FF" alt="Node.js" />
   <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&amp;logo=mysql&amp;logoColor=58A6FF" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&amp;logo=postgresql&amp;logoColor=58A6FF" alt="PostgreSQL" />
 </p>
-
-### Infrastructure & Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&amp;logo=linux&amp;logoColor=58A6FF" alt="Linux" />
